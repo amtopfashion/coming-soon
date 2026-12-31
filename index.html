@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- SEO: edit title and description here -->
+  <title>AM TOP FASHION | Coming Soon</title>
+  <meta name="description" content="AM TOP FASHION is launching soon. Watch the countdown and follow us on social media.">
+  <meta property="og:title" content="AM TOP FASHION | Coming Soon">
+  <meta property="og:description" content="Something new is on the way.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@300;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{display:['Sora','sans-serif'],body:['Manrope','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="script.js?v=7" defer></script>
+</head>
+<body class="bg-[#050817] font-body text-slate-200 antialiased">
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- Floating clothing icons (filled by script.js) -->
+  <div id="clothing" class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true"></div>
+
+  <!-- Background glow -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+    <div class="orb -left-32 -top-32 bg-blue-600"></div>
+    <div class="orb orb-2 -bottom-40 -right-32 bg-purple-600"></div>
+    <div class="orb orb-3 left-1/2 top-1/3 bg-indigo-500"></div>
+  </div>
+
+  <div class="relative flex min-h-[100svh] flex-col px-4 sm:px-6">
+    <main class="flex flex-1 flex-col items-center justify-center py-6 text-center">
+      <p id="brand" class="rise gradient-text shine max-w-full break-words font-display text-4xl font-extrabold tracking-tight sm:text-6xl">AM TOP FASHION</p>
+      <h1 id="heading" class="rise delay-1 mt-6 font-display text-2xl font-light uppercase tracking-[0.3em] text-white sm:text-4xl">Coming Soon</h1>
+
+      <div id="countdown" role="timer" class="rise delay-2 mt-10 grid w-full max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-5">
+        <div class="glass"><span id="days" class="num">00</span><span class="unit">Days</span></div>
+        <div class="glass"><span id="hours" class="num">00</span><span class="unit">Hours</span></div>
+        <div class="glass"><span id="minutes" class="num">00</span><span class="unit">Minutes</span></div>
+        <div class="glass"><span id="seconds" class="num">00</span><span class="unit">Seconds</span></div>
+      </div>
+
+      <p id="live" role="status" class="gradient-text mt-10 hidden font-display text-4xl font-extrabold sm:text-6xl">We Are Live!</p>
+
+      <ul class="rise delay-3 mt-12 flex flex-wrap justify-center gap-3 sm:gap-4" aria-label="Social media">
+        <li hidden><a class="social" data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.85v-8.38H7.08V12h3.02V9.36c0-2.99 1.78-4.64 4.5-4.64 1.3 0 2.67.23 2.67.23v2.94h-1.5c-1.49 0-1.95.92-1.95 1.87V12h3.32l-.53 3.47h-2.79v8.38A12 12 0 0 0 24 12z"/></svg></a></li>
+        <li hidden><a class="social" data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 1h10a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6zm0 2.2A3.8 3.8 0 0 0 3.2 7v10A3.8 3.8 0 0 0 7 20.800h10a3.8 3.8 0 0 0 3.8-3.8V7A3.8 3.8 0 0 0 17 3.200zM12 6.500a5.500 5.500 0 1 1 0 11 5.500 5.500 0 0 1 0-11zm0 2.2a3.3 3.3 0 1 0 0 6.600 3.3 3.3 0 0 0 0-6.600zm5.800-3.8a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.600z"/></svg></a></li>
+        <li hidden><a class="social" data-social="linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M2.500 8.500h4V22h-4zM4.500 2a2.400 2.400 0 1 1 0 4.800 2.400 2.400 0 0 1 0-4.800zM9 8.500h3.8v1.85C13.400 9.200 14.900 8.200 17 8.200c4 0 4.800 2.600 4.800 6V22h-4v-6.900c0-1.650 0-3.6-2.200-3.600s-2.600 1.700-2.600 3.500v7H9z"/></svg></a></li>
+        <li hidden><a class="social" data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M23.500 6.2a3 3 0 0 0-2.1-2.100C19.500 3.6 12 3.600 12 3.600s-7.500 0-9.400.5A3 3 0 0 0 .5 6.200C0 8.100 0 12 0 12s0 3.900.5 5.800a3 3 0 0 0 2.100 2.100c1.900.5 9.400.5 9.400.5s7.500 0 9.400-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-5.800.5-5.800s0-3.900-.5-5.800zM9.600 15.600V8.400l6.200 3.6z"/></svg></a></li>
+        <li hidden><a class="social" data-social="whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-9.500 16.500L1 23l5.6-1.470A11 11 0 1 0 12 1zm0 2a9 9 0 1 1-4.600 16.750l-.4-.23-3 .8.8-2.900-.26-.42A9 9 0 0 1 12 3zM8.300 7c-.6 0-1.500.900-1.500 2.300s1 2.800 1.2 3c.2.2 2 3.200 5 4.400 2.500 1 3 .8 3.600.7.600-.1 1.800-.8 2-1.500.3-.7.3-1.300.2-1.500l-2.300-1.100c-.3-.1-.5-.1-.7.2l-1 1.200c-.2.200-.4.200-.7.1-.3-.2-1.300-.5-2.4-1.500-.9-.8-1.5-1.8-1.7-2.100-.2-.3 0-.5.100-.6l.800-1c.100-.2.100-.4 0-.6l-1-2.4c-.2-.5-.5-.5-.7-.5z"/></svg></a></li>
+      </ul>
+    </main>
+
+    <footer class="py-6 text-center text-sm text-slate-400">
+      Design and Developed By
+      <a id="developer" class="credit" href="https://wahidit.top" target="_blank" rel="noopener noreferrer">Wahid</a>
+    </footer>
+  </div>
+</body>
+</html>
